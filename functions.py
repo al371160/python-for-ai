@@ -1,4 +1,5 @@
 from math import sqrt, pi
+import random
 
 math.sqrt(16)
 
@@ -12,3 +13,6 @@ def add (x, y):
 
 greet()
 add(x = 5, y = 10)
+
+def generate ():
+    return random.randint(1, 100)

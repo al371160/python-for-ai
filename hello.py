@@ -56,4 +56,4 @@ print(person.values())
 print(person.keys())
 
 import functions
-print(functions.add(person["age"], 10)) #25 + 10 lezgo!
+print(functions.add(person["age"], functions.generate()))
